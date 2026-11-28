@@ -57,8 +57,9 @@ def partida(modo):
                     juego.mezclar()
                     juego.repartir()
 
-                    juego.cartasJugador = [Carta("A", "D"), Carta("A", "D")]################## PARA TESTEAR
-                    juego.puntuacionJugador = juego.calcularPuntuacion(juego.cartasJugador)##################
+                    # Para testear
+                    #juego.cartasJugador = [Carta("A", "D"), Carta("A", "D")]
+                    #juego.puntuacionJugador = juego.calcularPuntuacion(juego.cartasJugador)
                 else:
                     printTablero(juego, ES.REPARTIR, "apuesta")
                     pedirApuesta(juego)

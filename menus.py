@@ -25,7 +25,7 @@ def menuPrincipalParaEstupidos():
     print('\n')
     print("(j) Blackjack 17, 3:2")
     print("(f) Blackjack 21, 3:2")
-    print("(d) Blackjack 99, 1:1")
+    #print("(d) Blackjack 99, 1:1")
     print("(k) Récords")
     print("(a) Reglas")
     print("(q) Salir")

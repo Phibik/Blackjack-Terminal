@@ -25,7 +25,7 @@ while opcion != "q":
         case "f":
             partida(21)
         case "d":
-            partida(99)
+            partida(17) # cambiar en un futuro a modo 99
         case "k":
             records()
         case "a":

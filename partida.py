@@ -2,6 +2,7 @@ import msvcrt
 import math
 from printeadas import *
 from juego import *
+from records import *
 
 def pedirApuesta(juego):
     while True:
@@ -325,6 +326,8 @@ def partida(modo):
                         juego.puntuacionDealer = juego.calcularPuntuacion(juego.cartasDealer)
 
                         juego.dinero += math.ceil(juego.apuestaJugador * 5 / 2)
+                        juego.victorias += 1
+                        juego.marcador += 1
 
                         printTablero(juego, es)
                         opcion = pedirInput() 
@@ -379,3 +382,9 @@ def partida(modo):
                 juego.double = True
 
                 ep = EP.INICIO
+
+    porcentaje = 0
+    if juego.victorias != 0:
+        porcentaje = round(juego.victorias / (juego.victorias + juego.derrotas) * 100)
+
+    escribir_record(modo, juego.marcador, porcentaje, juego.dinero)

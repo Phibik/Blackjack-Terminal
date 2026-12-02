@@ -1,11 +1,10 @@
 from menus import *
-from partida import partida
+from partida import partida # incluye, juego, baraja, carta y printeadas
 from records import records
 
 """
 TAREAS:
     - Arreglar menus (más bonitos)
-    - Hacer puntuacion en un .txt
 """
 
 opcion = ""
@@ -13,7 +12,7 @@ while opcion != "q":
 
     menuPrincipal()
     opcion = input("Selecciona una opción: ").lower()
-    while opcion != "j" and opcion != "f" and opcion != "d" and opcion != "k" and opcion != "a" and opcion != "q":
+    while opcion != "j" and opcion != "f" and opcion != "k" and opcion != "d" and opcion != "a" and opcion != "q":
         menuPrincipalParaEstupidos()
         opcion = input("Selecciona una opción: ").lower()
 
@@ -22,10 +21,9 @@ while opcion != "q":
             partida(17)
         case "f":
             partida(21)
-        case "d":
-            partida(17) # cambiar en un futuro a modo 99
         case "k":
-            records()
+            records(17)
+        case "d":
+            records(21)
         case "a":
             reglas()
-

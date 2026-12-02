@@ -4,14 +4,15 @@ def separador():
     print('')
 
 def menuPrincipal():
-    print("\n\n\n\n\n\n\n")
+    print("\n\n")
     print("==========================")
     print("        BLACKJACK")
     print("==========================")
     print('')
     print("(j) Blackjack 17, 3:2")
     print("(f) Blackjack 21, 3:2")
-    print("(k) Récords")
+    print("(k) Récords 17")
+    print("(d) Récords 21")
     print("(a) Reglas")
     print("(q) Salir")
     
@@ -25,8 +26,8 @@ def menuPrincipalParaEstupidos():
     print('\n')
     print("(j) Blackjack 17, 3:2")
     print("(f) Blackjack 21, 3:2")
-    #print("(d) Blackjack 99, 1:1")
-    print("(k) Récords")
+    print("(k) Récords 17")
+    print("(d) Récords 21")
     print("(a) Reglas")
     print("(q) Salir")
     
@@ -59,19 +60,3 @@ def reglas():
     
     separador()
     input("Pulsa cualquier tecla para volver al menú")
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-

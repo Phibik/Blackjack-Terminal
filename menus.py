@@ -60,3 +60,19 @@ def reglas():
     
     separador()
     input("Pulsa cualquier tecla para volver al menú")
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

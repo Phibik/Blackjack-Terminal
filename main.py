@@ -5,6 +5,9 @@ from records import records
 """
 TAREAS:
     - Arreglar menus (más bonitos)
+    - Hacer puntuacion en un .txt
+    - Hacer modo 99 (dealer hace mejor jugada estadisticamente)
+    - Arreglar codigo (hacerlo bonito, clase mano y más funciones en partida.py)
 """
 
 opcion = ""
@@ -27,3 +30,4 @@ while opcion != "q":
             records(21)
         case "a":
             reglas()
+

@@ -45,4 +45,3 @@ class Carta:
                 self.palo = "♠"
             case _:
                 self.palo = p
-

@@ -69,4 +69,3 @@ class Juego:
             nAses -= 1
 
         return puntos
-
